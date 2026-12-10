@@ -5,7 +5,9 @@ main:
   - title: "Blog"
     url: /blog/
   - title: "Research"
-    url: /academic/
+    url: /research/
+  - title: "Studies"
+    url: /studies/
   - title: "Professional Experience"
     url: /professional_experience/
   - title: "About"
