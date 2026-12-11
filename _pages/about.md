@@ -1,10 +1,10 @@
 ---
-layout: single
 title: "About"
 permalink: /about/
+layout: single
 author_profile: true
 toc: true
-toc_sticky: false
+toc_sticky: true
 ---
 
 My name is Rodrigo Muñoz Sánchez and I am Mexican, originally from Mexico City. I studied Civil Engineering at the Faculty of Engineering at UNAM, earned a master's degree in Earth Sciences at the Institute of Atmospheric Sciences and Climate Change at UNAM, and am currently pursuing a PhD in Climate Change at the Climate Change Research Program at UNAM, where I focus on decarbonization strategies and the socioeconomic impacts of climate change. I am the CEO and, together with my brother, the founder of REDUCE Soluciones, a company specializing in sustainable solar energy and rainwater harvesting solutions. For more than four years, I have been a professor at UNAM, where I have taught undergraduate and graduate courses in the Civil Engineering and Environmental Engineering programs.

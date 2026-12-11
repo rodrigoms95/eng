@@ -1,8 +1,10 @@
 ---
-layout: page
 title: "Studies"
 permalink: /studies/
+layout: single
 author_profile: true
+toc: true
+toc_sticky: true
 ---
 
 ## PhD - Atmospheric Science

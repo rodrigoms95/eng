@@ -4,7 +4,7 @@ title: "Professional_experience"
 permalink: /professional_experience/
 author_profile: true
 toc: true
-toc_sticky: false
+toc_sticky: true
 ---
 
 Here you'll find a summary of my professional activity.
